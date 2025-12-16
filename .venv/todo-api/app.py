@@ -35,7 +35,6 @@ def get_todo(todo_id):
 def create_todo():
     data = request.get_json()
 
-    # Validate request body
     if not data or "title" not in data:
         return jsonify({"error": "Title is required"}), 400
 
